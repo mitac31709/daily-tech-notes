@@ -1,0 +1,17 @@
+---
+import { TAGS } from '../consts';
+const { posts } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<ul class="post-list">
+  {posts.map((p) => (
+    <li>
+      <time datetime={p.data.date}>{p.data.date}</time>
+      <div>
+        <a class="post-title" href={`${base}/posts/${p.id}/`}>{p.data.title}</a>
+        <p class="summary">{p.data.summary}</p>
+        <p class="tags">{p.data.tags.map((t) => <a class="tag" href={`${base}/tags/${t}/`}>{TAGS[t].label}</a>)}</p>
+      </div>
+    </li>
+  ))}
+</ul>

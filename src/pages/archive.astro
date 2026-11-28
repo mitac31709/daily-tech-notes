@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const posts = (await getCollection('posts')).sort((a, b) => b.data.date.localeCompare(a.data.date));
+const base = import.meta.env.BASE_URL;
+const byMonth = new Map<string, typeof posts>();
+for (const p of posts) {
+  const k = p.data.date.slice(0, 7);
+  byMonth.set(k, [...(byMonth.get(k) ?? []), p]);
+}
+---
+<Base title="アーカイブ">
+  <h1>アーカイブ</h1>
+  {[...byMonth.entries()].map(([month, ps]) => (
+    <section>
+      <h2>{month.replace('-', '年')}月</h2>
+      <ul class="archive">
+        {ps.map((p) => <li><time datetime={p.data.date}>{p.data.date.slice(5)}</time> <a href={`${base}/posts/${p.id}/`}>{p.data.title}</a></li>)}
+      </ul>
+    </section>
+  ))}
+</Base>

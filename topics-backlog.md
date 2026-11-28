@@ -1,0 +1,25 @@
+# トピックのバックログ
+
+その日の記事に入らなかった良いネタを置く場所。毎日の手順で「先頭から優先して拾う」。
+採用したら `## 使用済み` へ移す（日付と記事名つき）。7日以上たった項目は、古い情報になっていないか確認してから使う。事実確認の取れない項目は載せない。
+
+形式: `- [ジャンル] 一行の説明 | 追加日 | 一次情報のURL | メモ`
+ジャンル: ai-tech / gadget / x-likes
+
+## 未使用
+
+- [ai-tech] Krea Motion：AIでモーショングラフィックスを作る編集画面を無料公開 | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Krea公式の発表ページを探して裏取りしてから使う
+- [ai-tech] Anthropic：Claude の Messages API を Python から Rust に移行（エージェントで差分を追跡・修正） | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Anthropic公式の技術ブログで裏取りが必要
+- [ai-tech] Gemini Live の Guided Vision（カメラ案内）が iOS に対応 | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Google公式で裏取りが必要
+- [ai-tech] ソフトバンク「Infrinia AI Cloud OS」が Kubernetes Conformance と Kubernetes AI Conformance の両方を日本企業製品で初めて取得 | 2026-11-28 | https://www.softbank.jp/corp/news/press/sbkk/2026/20261127_01/ | 一次情報あり。Kubernetes AI Conformance の中身を確認すると記事にしやすい
+- [ai-tech] 防衛省が「Defense AI Vision」を策定 | 2026-11-28 | https://www.mod.go.jp/j/press/news/2026/11/27a.html | 本文が短い。詳細資料を確認してから
+- [ai-tech] KPMGジャパン「AIエージェント統合管理ソリューション」提供開始 | 2026-11-28 | https://kpmg.com/jp/ja/media/press-releases/2026/11/ai-agent-management.html | シャドーAI対策。優先度低
+- [gadget] Adafruit Metro ESP32-P4 Hydra：UNO形状、ESP32-P4＋ESP32-C6、34.95ドル | 2026-11-28 | https://blog.adafruit.com/2026/11/03/the-python-on-microcontrollers-newsletter-adafruit-metro-p4-hydra-possible-new-raspberry-pi-boards-jit-gone-and-more/ | SparkFun の記事と比較すると面白い。同じページの「Raspberry Pi の新ボードの可能性」はデバイスツリー由来の未発表情報なので扱わない
+- [gadget] Raspberry Pi：GTA VI を Greenlight でリモートプレイ | 2026-11-28 | https://www.raspberrypi.com/News/ | 公式ニュース一覧。個別記事のURLを確認して詳細を読んでから
+- [gadget] Xiaomi 18 Pro / Pro Max（11/27発売）、Xiaomi Clip（イヤーカフ型）| 2026-11-28 | https://prtimes.jp/main/html/rd/p/000000266.000098799.html | プレスリリースの仕様を確認してから
+- [gadget] 富士フイルム instax mini Evo 2 新発売 | 2026-11-28 | https://www.fujifilm.com/jp/ja/news/list/14132 | 仕様は公式ページで確認してから
+- [x-likes] Gboard の半透明テーマが話題 | 2026-11-28 | https://x.com/_by_Galaxy_s20/status/2126502073428762750 | 画像のみの投稿で、元の機能や設定方法の裏取りができていない。Google公式の情報を探す
+
+## 使用済み
+
+- 2026-11-28 MONAKA／unkernel・tabc／Katagami／ノートPC内の「窓」の部屋／Antigravity v2.36.0／NVIDIA RTX Spark／SparkFun IoT RedBoard／Arduino Nano XL Link → `src/content/posts/2026-11-28.md`

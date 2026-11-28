@@ -1,0 +1,16 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { TAGS } from '../../consts';
+export function getStaticPaths() {
+  return Object.keys(TAGS).map((tag) => ({ params: { tag } }));
+}
+const { tag } = Astro.params;
+const posts = (await getCollection('posts', (p) => p.data.tags.includes(tag))).sort((a, b) => b.data.date.localeCompare(a.data.date));
+---
+<Base title={TAGS[tag].label} description={TAGS[tag].desc}>
+  <h1>{TAGS[tag].label}</h1>
+  <p class="muted">{TAGS[tag].desc}</p>
+  {posts.length ? <PostList posts={posts} /> : <p>まだ記事がありません。</p>}
+</Base>
