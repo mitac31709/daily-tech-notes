@@ -8,10 +8,12 @@
 
 ## 未使用
 
+- [x-likes] CloseTheLid：MacBookを閉じるとClaude Codeのセッションをクラウドのマシンへ引き継ぐツール（boat.dev利用） | 2026-11-29 | https://x.com/milindlabs/status/2126793927043019037 | 公式サイト・リポジトリのURLを確認して裏取りが必要
+- [x-likes] Ladybirdブラウザの個人フォークで、Webページのスクリーンショットを SVG で保存する機能 | 2026-11-29 | https://x.com/steren/status/2126896729647981004 | 投稿内のコードのリンク先（GitHub）を確認してから。公式機能ではない
+- [x-likes] imozuru X：X上の一次投稿をたどる読み取り専用のAgent Skill | 2026-11-29 | https://x.com/iru_cection/status/2126903896287379903 | GitHubリポジトリ（リプライに掲載）を確認して裏取りが必要
 - [ai-tech] Krea Motion：AIでモーショングラフィックスを作る編集画面を無料公開 | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Krea公式の発表ページを探して裏取りしてから使う
 - [ai-tech] Anthropic：Claude の Messages API を Python から Rust に移行（エージェントで差分を追跡・修正） | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Anthropic公式の技術ブログで裏取りが必要
 - [ai-tech] Gemini Live の Guided Vision（カメラ案内）が iOS に対応 | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Google公式で裏取りが必要
-- [ai-tech] ソフトバンク「Infrinia AI Cloud OS」が Kubernetes Conformance と Kubernetes AI Conformance の両方を日本企業製品で初めて取得 | 2026-11-28 | https://www.softbank.jp/corp/news/press/sbkk/2026/20261127_01/ | 一次情報あり。Kubernetes AI Conformance の中身を確認すると記事にしやすい
 - [ai-tech] 防衛省が「Defense AI Vision」を策定 | 2026-11-28 | https://www.mod.go.jp/j/press/news/2026/11/27a.html | 本文が短い。詳細資料を確認してから
 - [ai-tech] KPMGジャパン「AIエージェント統合管理ソリューション」提供開始 | 2026-11-28 | https://kpmg.com/jp/ja/media/press-releases/2026/11/ai-agent-management.html | シャドーAI対策。優先度低
 - [gadget] Adafruit Metro ESP32-P4 Hydra：UNO形状、ESP32-P4＋ESP32-C6、34.95ドル | 2026-11-28 | https://blog.adafruit.com/2026/11/03/the-python-on-microcontrollers-newsletter-adafruit-metro-p4-hydra-possible-new-raspberry-pi-boards-jit-gone-and-more/ | SparkFun の記事と比較すると面白い。同じページの「Raspberry Pi の新ボードの可能性」はデバイスツリー由来の未発表情報なので扱わない
@@ -22,4 +24,5 @@
 
 ## 使用済み
 
+- 2026-11-29 Antigravity Orchestrator設定／rustyfiles／ServerStarter2 v2.3.0／Infrinia AI Cloud OS のKubernetes認証／ESP ZeroCode AI／micro-ROSコンポーネント → `src/content/posts/2026-11-29.md`
 - 2026-11-28 MONAKA／unkernel・tabc／Katagami／ノートPC内の「窓」の部屋／Antigravity v2.36.0／NVIDIA RTX Spark／SparkFun IoT RedBoard／Arduino Nano XL Link → `src/content/posts/2026-11-28.md`
