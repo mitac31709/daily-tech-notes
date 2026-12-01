@@ -8,6 +8,9 @@
 
 ## 未使用
 
+- [gadget] ESP ZeroCode AI：自然言語の説明からESP-IDFのファームウェアを生成するブラウザツール | 2026-12-01 | https://developer.espressif.com/blog/2026/11/introducing-esp-zerocode-ai/ | 公式ブログを読んで内容・提供状況を確認してから
+- [gadget] Espressif：ESP-IDF向けmicro-ROSコンポーネント（ROS 2連携） | 2026-12-01 | https://developer.espressif.com/blog/2026/11/introducing-micro-ros-component/ | 内容を読んでから
+- [gadget] Arduino Cloud：カスタムパレットとRBACの拡張（Service/Viewerロール） | 2026-12-01 | https://blog.arduino.cc/2026/11/26/heres-whats-new-in-arduino-cloud-custom-palettes-and-expanded-rbac/ | 内容を読んでから
 - [ai-tech] OpenCode Rune：Rust製のネイティブなデスクトップ版を試験公開（Electron不使用とされる） | 2026-11-30 | https://github.com/anomalyco/opencode-rune | README・Releasesで状態を確認してから
 - [gadget] ESP RainMaker Neo：自分のAWSアカウントで動くオープンソースのIoTクラウド（Apache 2.0） | 2026-11-30 | https://developer.espressif.com/blog/2026/11/own-your-iot-cloud-esp-rainmaker-neo/ | 11/18の記事。OSS化は8月
 - [gadget] Arduino：純正ボード同梱キット向けの認証プログラム Powered by Arduino | 2026-11-30 | https://blog.arduino.cc/2026/11/24/building-your-product-on-the-original-join-powered-by-arduino-and-let-it-show/ | 内容を読んでから
@@ -26,6 +29,14 @@
 - [x-likes] Gboard の半透明テーマが話題 | 2026-11-28 | https://x.com/_by_Galaxy_s20/status/2126502073428762750 | 画像のみの投稿で、元の機能や設定方法の裏取りができていない。Google公式の情報を探す
 
 ## 使用済み
+
+- 2026-12-01 esp32-euicc（ESP32-S3をeSIMに） → src/content/posts/2026-12-01.md
+- 2026-12-01 Antigravity 追加利用規約の許可範囲 → src/content/posts/2026-12-01.md
+- 2026-12-01 Xiaomi-Lens-0 → src/content/posts/2026-12-01.md
+- 2026-12-01 Rust Anything → src/content/posts/2026-12-01.md
+- 2026-12-01 AWS Quick Docs/Sheets/Slides → src/content/posts/2026-12-01.md
+- 2026-12-01 Raspberry Pi OS イメージ毎日更新・ブラウザ非同梱 → src/content/posts/2026-12-01.md
+- 2026-12-01 Arduino UNO Q Enclosure → src/content/posts/2026-12-01.md
 
 - 2026-11-30 XREAL AURATHON／ドワンゴのコメント表示特許／DeNA日本語ASR／Nemotron-Labs-Image／AnthropicのRust移行／Workspace MCP・CLI／M5Stack Chain Captain／4-in-1 HAT → `src/content/posts/2026-11-30.md`
 - 2026-11-29 Antigravity Orchestrator設定／rustyfiles／ServerStarter2 v2.3.0／Infrinia AI Cloud OS のKubernetes認証／ESP ZeroCode AI／micro-ROSコンポーネント → `src/content/posts/2026-11-29.md`
