@@ -8,6 +8,12 @@
 
 ## 未使用
 
+- [ai-tech] AWS Greenlight（プレビュー）：社内ルールを決定的なルールに変換し、エージェントの外側で操作を検査・制限 | 2026-12-02 | https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/ | 自動推論の説明は発表元の主張。詳細ページを読んでから
+- [ai-tech] NVIDIA Nemotron 3.5 Decision（80億パラメータの意思決定モデル、12月中旬予定）・Nemotron 4 Super（2027年初頭） | 2026-12-02 | https://prtimes.jp/main/html/rd/p/000000685.000012662.html | 未提供のものは「予定」と書く
+- [ai-tech] NVIDIAとSpaceX、軌道データセンター向け Kyber Galaxy（Vera Rubin NVL72を宇宙向けに） | 2026-12-02 | https://prtimes.jp/main/html/rd/p/000000689.000012662.html | 構想段階の部分が多い。提供時期を確認してから
+- [ai-tech] Codex Cloud がブラウザとデスクトップを操作できるように（リポジトリなしでも開始可） | 2026-12-02 | https://community.openai.com/t/icymi-codex-cloud-gets-a-browser-and-desktop/1423525 | OpenAI公式のドキュメント・Changelogで対象プランと条件を確認してから
+- [gadget] Quectel と Canonical、一部IoTモジュール向けに長期サポートのUbuntuイメージ | 2026-12-02 | https://www.hackster.io/news/quectel-partners-with-canonical-to-offer-long-term-support-ubuntu-images-for-selected-iot-modules-6b9f47f1bd16 | 専門メディア経由。Canonical/Quectelの公式発表で裏取りが必要
+- [gadget] Flipper One のRAMを4GBに変更、Kickstarter支援者には有償アップグレード | 2026-12-02 | https://www.hackster.io/news/flipper-devices-drops-the-flipper-one-s-ram-to-4gb-but-offers-paid-upgrades-to-kickstarter-backers-c247b95fd95a | Flipper公式ブログで裏取りが必要
 - [gadget] ESP ZeroCode AI：自然言語の説明からESP-IDFのファームウェアを生成するブラウザツール | 2026-12-01 | https://developer.espressif.com/blog/2026/11/introducing-esp-zerocode-ai/ | 公式ブログを読んで内容・提供状況を確認してから
 - [gadget] Espressif：ESP-IDF向けmicro-ROSコンポーネント（ROS 2連携） | 2026-12-01 | https://developer.espressif.com/blog/2026/11/introducing-micro-ros-component/ | 内容を読んでから
 - [gadget] Arduino Cloud：カスタムパレットとRBACの拡張（Service/Viewerロール） | 2026-12-01 | https://blog.arduino.cc/2026/11/26/heres-whats-new-in-arduino-cloud-custom-palettes-and-expanded-rbac/ | 内容を読んでから
@@ -30,6 +36,7 @@
 
 ## 使用済み
 
+- 2026-12-02 LoopUI／ダングリングマークアップ／Amazon Ergo／CellGemma／OpenMV LiDARカメラ／Espressif Bluetooth ESL／Seeed XIAO Robot Kit → `src/content/posts/2026-12-02.md`
 - 2026-12-01 esp32-euicc（ESP32-S3をeSIMに） → src/content/posts/2026-12-01.md
 - 2026-12-01 Antigravity 追加利用規約の許可範囲 → src/content/posts/2026-12-01.md
 - 2026-12-01 Xiaomi-Lens-0 → src/content/posts/2026-12-01.md
