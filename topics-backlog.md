@@ -8,6 +8,8 @@
 
 ## 未使用
 
+- [gadget] Raspberry Pi Press『Learn to Code with C』改訂版（初心者向けC入門、購入またはダウンロード） | 2026-12-03 | https://www.raspberrypi.com/news/new-from-raspberry-pi-press-learn-to-code-with-c/ | 価格・入手方法を確認してから
+- [x-likes] Stambha：Apple シリコン向けmacOSをIntel/AMDのPCで動かすとされるOSSツール | 2026-12-03 | https://x.com/twtayaan/status/2128110127014433161 | 公式リポジトリで裏取りが必要。ライセンス（利用規約）上の注意も確認
 - [ai-tech] AWS Greenlight（プレビュー）：社内ルールを決定的なルールに変換し、エージェントの外側で操作を検査・制限 | 2026-12-02 | https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/ | 自動推論の説明は発表元の主張。詳細ページを読んでから
 - [ai-tech] NVIDIA Nemotron 3.5 Decision（80億パラメータの意思決定モデル、12月中旬予定）・Nemotron 4 Super（2027年初頭） | 2026-12-02 | https://prtimes.jp/main/html/rd/p/000000685.000012662.html | 未提供のものは「予定」と書く
 - [ai-tech] NVIDIAとSpaceX、軌道データセンター向け Kyber Galaxy（Vera Rubin NVL72を宇宙向けに） | 2026-12-02 | https://prtimes.jp/main/html/rd/p/000000689.000012662.html | 構想段階の部分が多い。提供時期を確認してから
@@ -18,7 +20,6 @@
 - [gadget] Espressif：ESP-IDF向けmicro-ROSコンポーネント（ROS 2連携） | 2026-12-01 | https://developer.espressif.com/blog/2026/11/introducing-micro-ros-component/ | 内容を読んでから
 - [gadget] Arduino Cloud：カスタムパレットとRBACの拡張（Service/Viewerロール） | 2026-12-01 | https://blog.arduino.cc/2026/11/26/heres-whats-new-in-arduino-cloud-custom-palettes-and-expanded-rbac/ | 内容を読んでから
 - [ai-tech] OpenCode Rune：Rust製のネイティブなデスクトップ版を試験公開（Electron不使用とされる） | 2026-11-30 | https://github.com/anomalyco/opencode-rune | README・Releasesで状態を確認してから
-- [gadget] ESP RainMaker Neo：自分のAWSアカウントで動くオープンソースのIoTクラウド（Apache 2.0） | 2026-11-30 | https://developer.espressif.com/blog/2026/11/own-your-iot-cloud-esp-rainmaker-neo/ | 11/18の記事。OSS化は8月
 - [gadget] Arduino：純正ボード同梱キット向けの認証プログラム Powered by Arduino | 2026-11-30 | https://blog.arduino.cc/2026/11/24/building-your-product-on-the-original-join-powered-by-arduino-and-let-it-show/ | 内容を読んでから
 - [x-likes] 安価なUSB-HDMIキャプチャで、エントロピーの高い映像を入れると映像が壊れるという観察 | 2026-11-30 | https://x.com/shapoco/status/2127272199837122968 | 個人の観察。帯域・圧縮方式の一次情報で裏取りが必要
 - [x-likes] CloseTheLid：MacBookを閉じるとClaude Codeのセッションをクラウドのマシンへ引き継ぐツール（boat.dev利用） | 2026-11-29 | https://x.com/milindlabs/status/2126793927043019037 | 公式サイト・リポジトリのURLを確認して裏取りが必要
@@ -36,6 +37,7 @@
 
 ## 使用済み
 
+- 2026-12-03 耐量子暗号の共同声明・NSA勧告／WireGuard v2／Gemini 4 Live／Mistral 生成物マーキング／MolmoWeb 2／フェイルセーフ水やり装置／ESP RainMaker Neo → `src/content/posts/2026-12-03.md`
 - 2026-12-02 LoopUI／ダングリングマークアップ／Amazon Ergo／CellGemma／OpenMV LiDARカメラ／Espressif Bluetooth ESL／Seeed XIAO Robot Kit → `src/content/posts/2026-12-02.md`
 - 2026-12-01 esp32-euicc（ESP32-S3をeSIMに） → src/content/posts/2026-12-01.md
 - 2026-12-01 Antigravity 追加利用規約の許可範囲 → src/content/posts/2026-12-01.md
