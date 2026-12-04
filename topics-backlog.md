@@ -8,6 +8,10 @@
 
 ## 未使用
 
+- [ai-tech] Google MedGemma 2：Gemma 4ベースの医療向けオープンモデル（26B MoE・E4B、ツール呼び出し対応） | 2026-12-04 | https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/ | 性能・用途の主張は発表元。ライセンス条件を確認してから
+- [ai-tech] Google Labs Pillowfort：Gemini 4で2D/3Dゲームを作る実験的なキャンバス（日本でも提供開始、18歳以上） | 2026-12-04 | https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/ | 提供地域・条件を確認してから
+- [ai-tech] NVIDIA Alpamayo 2 Edge for robotics：20億パラメータのナビゲーション用VLAとSFTレシピ | 2026-12-04 | https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/ | 公開形態・ライセンスを確認してから
+- [gadget] Athena：RP2350で動く33.3Mパラメータ（MoE）の英露小型言語モデル、HDMI端末で約3.5トークン/秒 | 2026-12-04 | https://github.com/rh1tech/athena | 数字は作者の自己申告。リポジトリのスターが少ないので扱いは慎重に
 - [gadget] Raspberry Pi Press『Learn to Code with C』改訂版（初心者向けC入門、購入またはダウンロード） | 2026-12-03 | https://www.raspberrypi.com/news/new-from-raspberry-pi-press-learn-to-code-with-c/ | 価格・入手方法を確認してから
 - [x-likes] Stambha：Apple シリコン向けmacOSをIntel/AMDのPCで動かすとされるOSSツール | 2026-12-03 | https://x.com/twtayaan/status/2128110127014433161 | 公式リポジトリで裏取りが必要。ライセンス（利用規約）上の注意も確認
 - [ai-tech] AWS Greenlight（プレビュー）：社内ルールを決定的なルールに変換し、エージェントの外側で操作を検査・制限 | 2026-12-02 | https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/ | 自動推論の説明は発表元の主張。詳細ページを読んでから
@@ -37,6 +41,7 @@
 
 ## 使用済み
 
+- 2026-12-04 ChromeのECDSA P-256 CA信頼停止／Granite Docling V2／ripgrep(memchr)の検索の工夫／Gemini API system_input／MAI Transcribe 2.5／VENTUNO Q Debianベータ／Arduino Cloud MCP → `src/content/posts/2026-12-04.md`
 - 2026-12-03 耐量子暗号の共同声明・NSA勧告／WireGuard v2／Gemini 4 Live／Mistral 生成物マーキング／MolmoWeb 2／フェイルセーフ水やり装置／ESP RainMaker Neo → `src/content/posts/2026-12-03.md`
 - 2026-12-02 LoopUI／ダングリングマークアップ／Amazon Ergo／CellGemma／OpenMV LiDARカメラ／Espressif Bluetooth ESL／Seeed XIAO Robot Kit → `src/content/posts/2026-12-02.md`
 - 2026-12-01 esp32-euicc（ESP32-S3をeSIMに） → src/content/posts/2026-12-01.md
