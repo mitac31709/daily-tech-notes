@@ -8,6 +8,9 @@
 
 ## 未使用
 
+- [x-likes] lily：ブラウザに指示すると操作するエージェント機能をOSS化したとされる | 2026-12-06 | https://x.com/heydarylll/status/2129224281364353283 | 投稿のみ。公開リポジトリのURLを確認して裏取りが必要
+- [ai-tech] Tencent Hunyuan HyProver：数学研究エージェントの枠組みをOSS化、未解決問題140問中64問とされる | 2026-12-06 | https://aidailybrief.cn/en/archives/2026-12-05 | まとめ記事経由。公式GitHub・論文で裏取りが必要
+- [ai-tech] OpenAI：ChatGPT dots をPlusの全世界ユーザーとEEA・英国・スイスに拡大 | 2026-12-06 | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt | 公式ページを読んで対象プランを確認してから
 - [x-likes] Durable Object上でWASM化したLinux（unkernel）を動かす格安サンドボックス、稼働時0.0056ドル/時・実行中にフォーク可とされる | 2026-12-05 | https://x.com/bertie_ai/status/2128888308759720112 | 作者の投稿のみ。公開リポジトリやブログで裏取りが必要
 - [ai-tech] Google MedGemma 2：Gemma 4ベースの医療向けオープンモデル（26B MoE・E4B、ツール呼び出し対応） | 2026-12-04 | https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/ | 性能・用途の主張は発表元。ライセンス条件を確認してから
 - [ai-tech] Google Labs Pillowfort：Gemini 4で2D/3Dゲームを作る実験的なキャンバス（日本でも提供開始、18歳以上） | 2026-12-04 | https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/ | 提供地域・条件を確認してから
@@ -32,15 +35,13 @@
 - [ai-tech] Krea Motion：AIでモーショングラフィックスを作る編集画面を無料公開 | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Krea公式の発表ページを探して裏取りしてから使う
 - [ai-tech] Gemini Live の Guided Vision（カメラ案内）が iOS に対応 | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Google公式で裏取りが必要
 - [ai-tech] 防衛省が「Defense AI Vision」を策定 | 2026-11-28 | https://www.mod.go.jp/j/press/news/2026/11/27a.html | 本文が短い。詳細資料を確認してから
-- [ai-tech] KPMGジャパン「AIエージェント統合管理ソリューション」提供開始 | 2026-11-28 | https://kpmg.com/jp/ja/media/press-releases/2026/11/ai-agent-management.html | シャドーAI対策。優先度低
 - [gadget] Adafruit Metro ESP32-P4 Hydra：UNO形状、ESP32-P4＋ESP32-C6、34.95ドル | 2026-11-28 | https://blog.adafruit.com/2026/11/03/the-python-on-microcontrollers-newsletter-adafruit-metro-p4-hydra-possible-new-raspberry-pi-boards-jit-gone-and-more/ | SparkFun の記事と比較すると面白い。同じページの「Raspberry Pi の新ボードの可能性」はデバイスツリー由来の未発表情報なので扱わない
-- [gadget] Raspberry Pi：GTA VI を Greenlight でリモートプレイ | 2026-11-28 | https://www.raspberrypi.com/News/ | 公式ニュース一覧。個別記事のURLを確認して詳細を読んでから
 - [gadget] Xiaomi 18 Pro / Pro Max（11/27発売）、Xiaomi Clip（イヤーカフ型）| 2026-11-28 | https://prtimes.jp/main/html/rd/p/000000266.000098799.html | プレスリリースの仕様を確認してから
 - [gadget] 富士フイルム instax mini Evo 2 新発売 | 2026-11-28 | https://www.fujifilm.com/jp/ja/news/list/14132 | 仕様は公式ページで確認してから
-- [x-likes] Gboard の半透明テーマが話題 | 2026-11-28 | https://x.com/_by_Galaxy_s20/status/2126502073428762750 | 画像のみの投稿で、元の機能や設定方法の裏取りができていない。Google公式の情報を探す
 
 ## 使用済み
 
+- 2026-12-06 Haru-122B-A10B-Preview／FinalEncore／Chronos-3／Hugging Face Container Repos／Mistral Crash Dynamics／M5Stack CoreP4X／TinyPICO[D]・TinyC6[D] → src/content/posts/2026-12-06.md
 - 2026-12-05 MMM-Bench／Qwen4-35B-A3B／MiniMax M4／富士通 Kozuchi PHOTON／ESP Board Manager／Learn to Code with C 改訂版 → `src/content/posts/2026-12-05.md`
 - 2026-12-04 ChromeのECDSA P-256 CA信頼停止／Granite Docling V2／ripgrep(memchr)の検索の工夫／Gemini API system_input／MAI Transcribe 2.5／VENTUNO Q Debianベータ／Arduino Cloud MCP → `src/content/posts/2026-12-04.md`
 - 2026-12-03 耐量子暗号の共同声明・NSA勧告／WireGuard v2／Gemini 4 Live／Mistral 生成物マーキング／MolmoWeb 2／フェイルセーフ水やり装置／ESP RainMaker Neo → `src/content/posts/2026-12-03.md`
