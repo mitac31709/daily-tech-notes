@@ -8,6 +8,10 @@
 
 ## 未使用
 
+- [ai-tech] Tencent WeMM-Embedding-Omni：テキスト・画像・音声・音付き動画を1つの埋め込み空間に入れるモデル群（0.9B〜35B-A3B）をOSS化 | 2026-12-10 | https://huggingface.co/collections/tencent/wemm-embedding | GitHub・論文(arXiv 2612.15097)でライセンスと性能の主張を確認してから
+- [ai-tech] lnlp-speech-ja：単一話者・約23.8時間の日本語自由発話音声データセット（非商用・事前承認制） | 2026-12-10 | https://huggingface.co/datasets/jojonki/lnlp-speech-ja | 利用条件を正確に書くこと
+- [ai-tech] Claude Explore（ベータ）：同僚が共有したアーティファクトを探して再利用できるページ | 2026-12-10 | https://claude.com/changelog/explore-is-now-in-beta | 公式Changelogを読んで対象プランを確認してから
+- [gadget] Arduino UNO Q でローカルLLMを動かすApp Labのハンズオン（Modulino Thermo＋arduino:llm Brick） | 2026-12-10 | https://blog.arduino.cc/2026/12/09/running-a-local-llm-on-the-arduino-uno-q-board-a-hands-on-project-using-arduino-app-lab/ | 内容を読んでから
 - [x-likes] lily：ブラウザに指示すると操作するエージェント機能をOSS化したとされる | 2026-12-06 | https://x.com/heydarylll/status/2129224281364353283 | 投稿のみ。公開リポジトリのURLを確認して裏取りが必要
 - [ai-tech] Tencent Hunyuan HyProver：数学研究エージェントの枠組みをOSS化、未解決問題140問中64問とされる | 2026-12-06 | https://aidailybrief.cn/en/archives/2026-12-05 | まとめ記事経由。公式GitHub・論文で裏取りが必要
 - [ai-tech] OpenAI：ChatGPT dots をPlusの全世界ユーザーとEEA・英国・スイスに拡大 | 2026-12-06 | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt | 公式ページを読んで対象プランを確認してから
@@ -34,13 +38,10 @@
 - [x-likes] imozuru X：X上の一次投稿をたどる読み取り専用のAgent Skill | 2026-11-29 | https://x.com/iru_cection/status/2126903896287379903 | GitHubリポジトリ（リプライに掲載）を確認して裏取りが必要
 - [ai-tech] Krea Motion：AIでモーショングラフィックスを作る編集画面を無料公開 | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Krea公式の発表ページを探して裏取りしてから使う
 - [ai-tech] Gemini Live の Guided Vision（カメラ案内）が iOS に対応 | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Google公式で裏取りが必要
-- [ai-tech] 防衛省が「Defense AI Vision」を策定 | 2026-11-28 | https://www.mod.go.jp/j/press/news/2026/11/27a.html | 本文が短い。詳細資料を確認してから
-- [gadget] Adafruit Metro ESP32-P4 Hydra：UNO形状、ESP32-P4＋ESP32-C6、34.95ドル | 2026-11-28 | https://blog.adafruit.com/2026/11/03/the-python-on-microcontrollers-newsletter-adafruit-metro-p4-hydra-possible-new-raspberry-pi-boards-jit-gone-and-more/ | SparkFun の記事と比較すると面白い。同じページの「Raspberry Pi の新ボードの可能性」はデバイスツリー由来の未発表情報なので扱わない
-- [gadget] Xiaomi 18 Pro / Pro Max（11/27発売）、Xiaomi Clip（イヤーカフ型）| 2026-11-28 | https://prtimes.jp/main/html/rd/p/000000266.000098799.html | プレスリリースの仕様を確認してから
-- [gadget] 富士フイルム instax mini Evo 2 新発売 | 2026-11-28 | https://www.fujifilm.com/jp/ja/news/list/14132 | 仕様は公式ページで確認してから
 
 ## 使用済み
 
+- 2026-12-10 Stockmark-OCR／Kanaria v1.0／Claude Code AOTコンパイル／Universal Brain Model／Helium DRM対応／Gemini agent for business世界展開／Raspberry Pi 5 Suspend to RAM／Espressif MiniHub → src/content/posts/2026-12-10.md
 - 2026-12-06 Haru-122B-A10B-Preview／FinalEncore／Chronos-3／Hugging Face Container Repos／Mistral Crash Dynamics／M5Stack CoreP4X／TinyPICO[D]・TinyC6[D] → src/content/posts/2026-12-06.md
 - 2026-12-05 MMM-Bench／Qwen4-35B-A3B／MiniMax M4／富士通 Kozuchi PHOTON／ESP Board Manager／Learn to Code with C 改訂版 → `src/content/posts/2026-12-05.md`
 - 2026-12-04 ChromeのECDSA P-256 CA信頼停止／Granite Docling V2／ripgrep(memchr)の検索の工夫／Gemini API system_input／MAI Transcribe 2.5／VENTUNO Q Debianベータ／Arduino Cloud MCP → `src/content/posts/2026-12-04.md`
