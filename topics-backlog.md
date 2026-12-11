@@ -41,6 +41,7 @@
 
 ## 使用済み
 
+- 2026-12-11 iDroid／Claude Duet 正式提供／Gemini Transcribe 1／hf-s3ream／Raspberry Pi 5 低消費電力モード／M5Stack Stamp-S3 Mini → src/content/posts/2026-12-11.md
 - 2026-12-10 Stockmark-OCR／Kanaria v1.0／Claude Code AOTコンパイル／Universal Brain Model／Helium DRM対応／Gemini agent for business世界展開／Raspberry Pi 5 Suspend to RAM／Espressif MiniHub → src/content/posts/2026-12-10.md
 - 2026-12-06 Haru-122B-A10B-Preview／FinalEncore／Chronos-3／Hugging Face Container Repos／Mistral Crash Dynamics／M5Stack CoreP4X／TinyPICO[D]・TinyC6[D] → src/content/posts/2026-12-06.md
 - 2026-12-05 MMM-Bench／Qwen4-35B-A3B／MiniMax M4／富士通 Kozuchi PHOTON／ESP Board Manager／Learn to Code with C 改訂版 → `src/content/posts/2026-12-05.md`
