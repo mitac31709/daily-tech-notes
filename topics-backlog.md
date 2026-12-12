@@ -8,10 +8,10 @@
 
 ## 未使用
 
+- [gadget] Elecrow ThinkNode M8：nRF52840のLoRa/Meshtastic腕時計（1.54インチE-Ink・GPS） | 2026-12-12 | https://www.cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps/ | 専門メディア経由。Elecrow公式ページで仕様・価格の裏取りが必要
 - [ai-tech] Tencent WeMM-Embedding-Omni：テキスト・画像・音声・音付き動画を1つの埋め込み空間に入れるモデル群（0.9B〜35B-A3B）をOSS化 | 2026-12-10 | https://huggingface.co/collections/tencent/wemm-embedding | GitHub・論文(arXiv 2612.15097)でライセンスと性能の主張を確認してから
 - [ai-tech] lnlp-speech-ja：単一話者・約23.8時間の日本語自由発話音声データセット（非商用・事前承認制） | 2026-12-10 | https://huggingface.co/datasets/jojonki/lnlp-speech-ja | 利用条件を正確に書くこと
 - [ai-tech] Claude Explore（ベータ）：同僚が共有したアーティファクトを探して再利用できるページ | 2026-12-10 | https://claude.com/changelog/explore-is-now-in-beta | 公式Changelogを読んで対象プランを確認してから
-- [gadget] Arduino UNO Q でローカルLLMを動かすApp Labのハンズオン（Modulino Thermo＋arduino:llm Brick） | 2026-12-10 | https://blog.arduino.cc/2026/12/09/running-a-local-llm-on-the-arduino-uno-q-board-a-hands-on-project-using-arduino-app-lab/ | 内容を読んでから
 - [x-likes] lily：ブラウザに指示すると操作するエージェント機能をOSS化したとされる | 2026-12-06 | https://x.com/heydarylll/status/2129224281364353283 | 投稿のみ。公開リポジトリのURLを確認して裏取りが必要
 - [ai-tech] Tencent Hunyuan HyProver：数学研究エージェントの枠組みをOSS化、未解決問題140問中64問とされる | 2026-12-06 | https://aidailybrief.cn/en/archives/2026-12-05 | まとめ記事経由。公式GitHub・論文で裏取りが必要
 - [ai-tech] OpenAI：ChatGPT dots をPlusの全世界ユーザーとEEA・英国・スイスに拡大 | 2026-12-06 | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt | 公式ページを読んで対象プランを確認してから
@@ -41,6 +41,7 @@
 
 ## 使用済み
 
+- 2026-12-12 GPT-6.3 Astra／コンパイラのマジックナンバー除算／ZAYA1.5-8B-Diffusion／GitHub Desktop 4.0／AlphaFold Kinome／ESP32-S31のLinux／UNO QのローカルLLM → src/content/posts/2026-12-12.md
 - 2026-12-11 iDroid／Claude Duet 正式提供／Gemini Transcribe 1／hf-s3ream／Raspberry Pi 5 低消費電力モード／M5Stack Stamp-S3 Mini → src/content/posts/2026-12-11.md
 - 2026-12-10 Stockmark-OCR／Kanaria v1.0／Claude Code AOTコンパイル／Universal Brain Model／Helium DRM対応／Gemini agent for business世界展開／Raspberry Pi 5 Suspend to RAM／Espressif MiniHub → src/content/posts/2026-12-10.md
 - 2026-12-06 Haru-122B-A10B-Preview／FinalEncore／Chronos-3／Hugging Face Container Repos／Mistral Crash Dynamics／M5Stack CoreP4X／TinyPICO[D]・TinyC6[D] → src/content/posts/2026-12-06.md
