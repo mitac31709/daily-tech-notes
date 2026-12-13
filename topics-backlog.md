@@ -8,6 +8,10 @@
 
 ## 未使用
 
+- [ai-tech] Perplexity pplx-decider v1.3：はい・いいえや選択肢を確率で返す27Bの判断用モデル（NVIDIA NIMで提供） | 2026-12-13 | https://theindependentai.com/news/2026-12-12 | まとめ記事経由。Perplexity・NVIDIAの公式ページで裏取りが必要
+- [ai-tech] Anthropic、未公開の社内モデル Model 7 を受けてRisk Reportを更新、次の大規模学習を1月に延期 | 2026-12-13 | https://theindependentai.com/news/2026-12-12 | まとめ記事経由。Anthropic公式のRisk Report更新ページで裏取りが必要
+- [ai-tech] Claude Managed Agents for Amazon Bedrock（プレビュー） | 2026-12-13 | https://www.haiai123.com/en/hot/13168 | まとめ記事経由。AWS Machine Learning Blogの原文で裏取りが必要
+- [gadget] Raspberry Pi：ローカルで動くGPTチャットボットを作る（AI Projects with Raspberry Pi） | 2026-12-13 | https://www.raspberrypi.com/news/ | 2026-12-09の公式ニュース。記事本文を読んでから
 - [gadget] Elecrow ThinkNode M8：nRF52840のLoRa/Meshtastic腕時計（1.54インチE-Ink・GPS） | 2026-12-12 | https://www.cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps/ | 専門メディア経由。Elecrow公式ページで仕様・価格の裏取りが必要
 - [ai-tech] Tencent WeMM-Embedding-Omni：テキスト・画像・音声・音付き動画を1つの埋め込み空間に入れるモデル群（0.9B〜35B-A3B）をOSS化 | 2026-12-10 | https://huggingface.co/collections/tencent/wemm-embedding | GitHub・論文(arXiv 2612.15097)でライセンスと性能の主張を確認してから
 - [ai-tech] lnlp-speech-ja：単一話者・約23.8時間の日本語自由発話音声データセット（非商用・事前承認制） | 2026-12-10 | https://huggingface.co/datasets/jojonki/lnlp-speech-ja | 利用条件を正確に書くこと
@@ -33,14 +37,10 @@
 - [ai-tech] OpenCode Rune：Rust製のネイティブなデスクトップ版を試験公開（Electron不使用とされる） | 2026-11-30 | https://github.com/anomalyco/opencode-rune | README・Releasesで状態を確認してから
 - [gadget] Arduino：純正ボード同梱キット向けの認証プログラム Powered by Arduino | 2026-11-30 | https://blog.arduino.cc/2026/11/24/building-your-product-on-the-original-join-powered-by-arduino-and-let-it-show/ | 内容を読んでから
 - [x-likes] 安価なUSB-HDMIキャプチャで、エントロピーの高い映像を入れると映像が壊れるという観察 | 2026-11-30 | https://x.com/shapoco/status/2127272199837122968 | 個人の観察。帯域・圧縮方式の一次情報で裏取りが必要
-- [x-likes] CloseTheLid：MacBookを閉じるとClaude Codeのセッションをクラウドのマシンへ引き継ぐツール（boat.dev利用） | 2026-11-29 | https://x.com/milindlabs/status/2126793927043019037 | 公式サイト・リポジトリのURLを確認して裏取りが必要
-- [x-likes] Ladybirdブラウザの個人フォークで、Webページのスクリーンショットを SVG で保存する機能 | 2026-11-29 | https://x.com/steren/status/2126896729647981004 | 投稿内のコードのリンク先（GitHub）を確認してから。公式機能ではない
-- [x-likes] imozuru X：X上の一次投稿をたどる読み取り専用のAgent Skill | 2026-11-29 | https://x.com/iru_cection/status/2126903896287379903 | GitHubリポジトリ（リプライに掲載）を確認して裏取りが必要
-- [ai-tech] Krea Motion：AIでモーショングラフィックスを作る編集画面を無料公開 | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Krea公式の発表ページを探して裏取りしてから使う
-- [ai-tech] Gemini Live の Guided Vision（カメラ案内）が iOS に対応 | 2026-11-28 | https://theamedition.com/2026-11-27/ | まとめ記事経由。Google公式で裏取りが必要
 
 ## 使用済み
 
+- 2026-12-13 OpenAIのシャヌエル予想・abc予想原稿とLean検証／RSCode／Mecari／CANOS-PST・CANOS-Switch／Copilot decision models／UP WCL／UNO Q Dream Lab → src/content/posts/2026-12-13.md
 - 2026-12-12 GPT-6.3 Astra／コンパイラのマジックナンバー除算／ZAYA1.5-8B-Diffusion／GitHub Desktop 4.0／AlphaFold Kinome／ESP32-S31のLinux／UNO QのローカルLLM → src/content/posts/2026-12-12.md
 - 2026-12-11 iDroid／Claude Duet 正式提供／Gemini Transcribe 1／hf-s3ream／Raspberry Pi 5 低消費電力モード／M5Stack Stamp-S3 Mini → src/content/posts/2026-12-11.md
 - 2026-12-10 Stockmark-OCR／Kanaria v1.0／Claude Code AOTコンパイル／Universal Brain Model／Helium DRM対応／Gemini agent for business世界展開／Raspberry Pi 5 Suspend to RAM／Espressif MiniHub → src/content/posts/2026-12-10.md
