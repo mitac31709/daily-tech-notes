@@ -8,6 +8,8 @@
 
 ## 未使用
 
+- [ai-tech] Google、MITの新しいQuantum Systems Laboratoryに専用の超伝導量子コンピューター（100量子ビット強）を設置、2027年設置開始・2028年利用開始予定 | 2026-12-14 | https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/ | 2026-12-09の発表。MIT Newsとあわせて仕様・時期を確認してから
+- [ai-tech] Anthropic Institute：Claude利用者49万74人へのインタビューで、最多の要望はより安全なAI（32%）、次いで利用しやすさ（27%） | 2026-12-14 | https://institute.anthropic.com/your-thoughts-on-ai/analysis/ | 既存利用者への任意調査なので一般世論とは違う点を明記
 - [ai-tech] Perplexity pplx-decider v1.3：はい・いいえや選択肢を確率で返す27Bの判断用モデル（NVIDIA NIMで提供） | 2026-12-13 | https://theindependentai.com/news/2026-12-12 | まとめ記事経由。Perplexity・NVIDIAの公式ページで裏取りが必要
 - [ai-tech] Anthropic、未公開の社内モデル Model 7 を受けてRisk Reportを更新、次の大規模学習を1月に延期 | 2026-12-13 | https://theindependentai.com/news/2026-12-12 | まとめ記事経由。Anthropic公式のRisk Report更新ページで裏取りが必要
 - [ai-tech] Claude Managed Agents for Amazon Bedrock（プレビュー） | 2026-12-13 | https://www.haiai123.com/en/hot/13168 | まとめ記事経由。AWS Machine Learning Blogの原文で裏取りが必要
@@ -34,12 +36,10 @@
 - [gadget] ESP ZeroCode AI：自然言語の説明からESP-IDFのファームウェアを生成するブラウザツール | 2026-12-01 | https://developer.espressif.com/blog/2026/11/introducing-esp-zerocode-ai/ | 公式ブログを読んで内容・提供状況を確認してから
 - [gadget] Espressif：ESP-IDF向けmicro-ROSコンポーネント（ROS 2連携） | 2026-12-01 | https://developer.espressif.com/blog/2026/11/introducing-micro-ros-component/ | 内容を読んでから
 - [gadget] Arduino Cloud：カスタムパレットとRBACの拡張（Service/Viewerロール） | 2026-12-01 | https://blog.arduino.cc/2026/11/26/heres-whats-new-in-arduino-cloud-custom-palettes-and-expanded-rbac/ | 内容を読んでから
-- [ai-tech] OpenCode Rune：Rust製のネイティブなデスクトップ版を試験公開（Electron不使用とされる） | 2026-11-30 | https://github.com/anomalyco/opencode-rune | README・Releasesで状態を確認してから
-- [gadget] Arduino：純正ボード同梱キット向けの認証プログラム Powered by Arduino | 2026-11-30 | https://blog.arduino.cc/2026/11/24/building-your-product-on-the-original-join-powered-by-arduino-and-let-it-show/ | 内容を読んでから
-- [x-likes] 安価なUSB-HDMIキャプチャで、エントロピーの高い映像を入れると映像が壊れるという観察 | 2026-11-30 | https://x.com/shapoco/status/2127272199837122968 | 個人の観察。帯域・圧縮方式の一次情報で裏取りが必要
 
 ## 使用済み
 
+- 2026-12-14 Microsoft 365アプリのサインアウト不具合／Clef 2／MozillaのGPT-6 Cyber／Tracebitのゲームの罠／HDCP 2.x鍵の流出／ESP-IDF v6.2-beta1／Meta Muse Charm → src/content/posts/2026-12-14.md
 - 2026-12-13 OpenAIのシャヌエル予想・abc予想原稿とLean検証／RSCode／Mecari／CANOS-PST・CANOS-Switch／Copilot decision models／UP WCL／UNO Q Dream Lab → src/content/posts/2026-12-13.md
 - 2026-12-12 GPT-6.3 Astra／コンパイラのマジックナンバー除算／ZAYA1.5-8B-Diffusion／GitHub Desktop 4.0／AlphaFold Kinome／ESP32-S31のLinux／UNO QのローカルLLM → src/content/posts/2026-12-12.md
 - 2026-12-11 iDroid／Claude Duet 正式提供／Gemini Transcribe 1／hf-s3ream／Raspberry Pi 5 低消費電力モード／M5Stack Stamp-S3 Mini → src/content/posts/2026-12-11.md
