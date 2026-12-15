@@ -8,6 +8,8 @@
 
 ## 未使用
 
+- [gadget] Raspberry Pi OS（Debian 13 trixie）の新イメージ、2026-12-14版でカーネル6.18 | 2026-12-15 | https://www.raspberrypi.com/software/operating-systems/ | リリースノートで変更点を確認してから
+- [x-likes] LLMがスクリーンショット入力とキー・マウス出力だけでMinecraftをランダムシードでクリアしたとされる | 2026-12-15 | https://x.com/amilabsolute/status/2132661146486202709 | 投稿のみ。論文・リポジトリなど一次情報で裏取りが必要
 - [ai-tech] Google、MITの新しいQuantum Systems Laboratoryに専用の超伝導量子コンピューター（100量子ビット強）を設置、2027年設置開始・2028年利用開始予定 | 2026-12-14 | https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/ | 2026-12-09の発表。MIT Newsとあわせて仕様・時期を確認してから
 - [ai-tech] Anthropic Institute：Claude利用者49万74人へのインタビューで、最多の要望はより安全なAI（32%）、次いで利用しやすさ（27%） | 2026-12-14 | https://institute.anthropic.com/your-thoughts-on-ai/analysis/ | 既存利用者への任意調査なので一般世論とは違う点を明記
 - [ai-tech] Perplexity pplx-decider v1.3：はい・いいえや選択肢を確率で返す27Bの判断用モデル（NVIDIA NIMで提供） | 2026-12-13 | https://theindependentai.com/news/2026-12-12 | まとめ記事経由。Perplexity・NVIDIAの公式ページで裏取りが必要
@@ -56,7 +58,6 @@
 - 2026-12-01 AWS Quick Docs/Sheets/Slides → src/content/posts/2026-12-01.md
 - 2026-12-01 Raspberry Pi OS イメージ毎日更新・ブラウザ非同梱 → src/content/posts/2026-12-01.md
 - 2026-12-01 Arduino UNO Q Enclosure → src/content/posts/2026-12-01.md
-
 - 2026-11-30 XREAL AURATHON／ドワンゴのコメント表示特許／DeNA日本語ASR／Nemotron-Labs-Image／AnthropicのRust移行／Workspace MCP・CLI／M5Stack Chain Captain／4-in-1 HAT → `src/content/posts/2026-11-30.md`
 - 2026-11-29 Antigravity Orchestrator設定／rustyfiles／ServerStarter2 v2.3.0／Infrinia AI Cloud OS のKubernetes認証／ESP ZeroCode AI／micro-ROSコンポーネント → `src/content/posts/2026-11-29.md`
 - 2026-11-28 MONAKA／unkernel・tabc／Katagami／ノートPC内の「窓」の部屋／Antigravity v2.36.0／NVIDIA RTX Spark／SparkFun IoT RedBoard／Arduino Nano XL Link → `src/content/posts/2026-11-28.md`
