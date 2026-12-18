@@ -8,9 +8,9 @@
 
 ## 未使用
 
+- [ai-tech] Google、生物医学向け埋め込みモデル「EmbeddingGemma for Biomedicine」を発表 | 2026-12-18 | https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/ | 公式ブログを読んで仕様・ライセンスを確認してから
 - [ai-tech] Geminiアプリ：今後ChatとTasksを1つの体験に統合し、答えるか作業するかをGeminiが判断する予定 | 2026-12-17 | https://x.com/GeminiApp/status/2133299212658040951 | 公式アカウントの投稿のみ。blog.googleの発表で時期・対象を確認してから
 - [ai-tech] Windows：8GBメモリーのノートPCでマルチタスクが最大40%速くなったとする告知 | 2026-12-17 | https://x.com/Windows/status/2132932858876481942 | 公式アカウントの宣伝投稿のみ。Windows公式ブログで対象ビルドと測定条件を確認してから
-- [gadget] AstroNav Nano：RP2350A搭載、16×13.6mmのオープンソースのモデルロケット用フライトコンピューター | 2026-12-17 | https://www.cnx-software.com/ | 専門メディア経由。YoupSpace公式ページ・リポジトリで仕様と価格の裏取りが必要
 - [gadget] Raspberry Pi OS（Debian 13 trixie）の新イメージ、2026-12-14版でカーネル6.18 | 2026-12-15 | https://www.raspberrypi.com/software/operating-systems/ | リリースノートで変更点を確認してから
 - [x-likes] LLMがスクリーンショット入力とキー・マウス出力だけでMinecraftをランダムシードでクリアしたとされる | 2026-12-15 | https://x.com/amilabsolute/status/2132661146486202709 | 投稿のみ。論文・リポジトリなど一次情報で裏取りが必要
 - [ai-tech] Google、MITの新しいQuantum Systems Laboratoryに専用の超伝導量子コンピューター（100量子ビット強）を設置、2027年設置開始・2028年利用開始予定 | 2026-12-14 | https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/ | 2026-12-09の発表。MIT Newsとあわせて仕様・時期を確認してから
@@ -27,13 +27,10 @@
 - [ai-tech] Tencent Hunyuan HyProver：数学研究エージェントの枠組みをOSS化、未解決問題140問中64問とされる | 2026-12-06 | https://aidailybrief.cn/en/archives/2026-12-05 | まとめ記事経由。公式GitHub・論文で裏取りが必要
 - [ai-tech] OpenAI：ChatGPT dots をPlusの全世界ユーザーとEEA・英国・スイスに拡大 | 2026-12-06 | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt | 公式ページを読んで対象プランを確認してから
 - [x-likes] Durable Object上でWASM化したLinux（unkernel）を動かす格安サンドボックス、稼働時0.0056ドル/時・実行中にフォーク可とされる | 2026-12-05 | https://x.com/bertie_ai/status/2128888308759720112 | 作者の投稿のみ。公開リポジトリやブログで裏取りが必要
-- [ai-tech] Google MedGemma 2：Gemma 4ベースの医療向けオープンモデル（26B MoE・E4B、ツール呼び出し対応） | 2026-12-04 | https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/ | 性能・用途の主張は発表元。ライセンス条件を確認してから
-- [ai-tech] Google Labs Pillowfort：Gemini 4で2D/3Dゲームを作る実験的なキャンバス（日本でも提供開始、18歳以上） | 2026-12-04 | https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/ | 提供地域・条件を確認してから
-- [ai-tech] NVIDIA Alpamayo 2 Edge for robotics：20億パラメータのナビゲーション用VLAとSFTレシピ | 2026-12-04 | https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/ | 公開形態・ライセンスを確認してから
-- [gadget] Athena：RP2350で動く33.3Mパラメータ（MoE）の英露小型言語モデル、HDMI端末で約3.5トークン/秒 | 2026-12-04 | https://github.com/rh1tech/athena | 数字は作者の自己申告。リポジトリのスターが少ないので扱いは慎重に
 
 ## 使用済み
 
+- 2026-12-18 Mistral 5（Nano・Flash）／Relic-Y2K-20B-Chat（ChatY2K）／Naimer Keyboard／VirtualBox元開発者の存続検討／Claude Conjectures／Gemini Live 1・Duplex 1／AstroNav Nano → src/content/posts/2026-12-18.md
 - 2026-12-17 さくらのレンタルサーバ障害／Blink-4.3M／Gemini Decision 2／Hydra 1 Flash／La–Sc–Hの270K超伝導／Gemini Titanium／ODROID-R1／ESP32-C5のIEC 60730 Class B → src/content/posts/2026-12-17.md
 - 2026-12-14 Microsoft 365アプリのサインアウト不具合／Clef 2／MozillaのGPT-6 Cyber／Tracebitのゲームの罠／HDCP 2.x鍵の流出／ESP-IDF v6.2-beta1／Meta Muse Charm → src/content/posts/2026-12-14.md
 - 2026-12-13 OpenAIのシャヌエル予想・abc予想原稿とLean検証／RSCode／Mecari／CANOS-PST・CANOS-Switch／Copilot decision models／UP WCL／UNO Q Dream Lab → src/content/posts/2026-12-13.md
